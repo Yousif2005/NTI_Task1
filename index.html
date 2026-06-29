@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Appointment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+   
+    <div class="left">
+        <img src="https://media.istockphoto.com/id/171296819/photo/african-american-female-doctor-holding-a-clipboard-isolated.jpg?s=612x612&w=0&k=20&c=hCJk-9gsOff8Fac04a11VMOwflMYiRXUVfAj3UTn67U=" alt="Doctor">
+    </div>
+
+    
+    <div class="right">
+
+        <h1>Doctor Appointment Form</h1>
+        <hr>
+   
+        <form>
+
+            <div class="row">
+                <label>Appointment Date</label>
+                <input type="date">
+            </div>
+
+            <div class="row">
+                <label>Appointment Time</label>
+                <input type="time">
+            </div>
+
+            <div class="row">
+                <label>Name</label>
+
+                <div class="name">
+                    <input type="text" placeholder="First">
+                    <input type="text" placeholder="Last">
+                </div>
+            </div>
+
+            <div class="row">
+                <label>Gender</label>
+
+                <div>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </div>
+            </div>
+
+            <div class="row">
+                <label>Phone</label>
+                <input type="tel" placeholder="####">
+            </div>
+
+            <div class="row">
+                <label>Address</label>
+
+                <div class="name">
+                    <input type="text" placeholder="City">
+                    <input type="text" placeholder="State">
+                </div>
+            </div>
+
+            <div class="row">
+                <label>Your Query</label>
+                <textarea rows="5"></textarea>
+            </div>
+
+            <div class="row">
+                <label>Appointment Type</label>
+
+                <div class="check">
+
+                    <p>Select which appointment type(s) you require</p>
+
+                    <label>
+                        <input type="checkbox"> Cervix checkup
+                    </label>
+
+                    <label>
+                        <input type="checkbox"> Heart checkup
+                    </label>
+
+                    <label>
+                        <input type="checkbox"> Eye check-up
+                    </label>
+
+                    <label>
+                        <input type="checkbox"> Hearing Test
+                    </label>
+
+                </div>
+
+            </div>
+
+            <button type="submit">Send</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
